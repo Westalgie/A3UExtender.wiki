@@ -1,3 +1,3 @@
-- [Developer documentation](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Developer-Documentation)
+- [Developer Documentation](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Developer-Documentation)
+- [Developer Advice](https://github.com/Westalgie/A3UExtender/wiki/Developer-Advice)
 - [Built example](https://github.com/Westalgie/A3UExtender/wiki/Built-example)
-
